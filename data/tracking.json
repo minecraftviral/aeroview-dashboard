@@ -21022,7 +21022,9 @@
     "replyDate": null,
     "status": "sent",
     "followedUp1": false,
-    "followedUp2": false
+    "followedUp2": false,
+    "followedUp": true,
+    "followUpDate": "2026-12-16T15:01:12.926Z"
   },
   {
     "type": "new",
@@ -21047,7 +21049,9 @@
     "replyDate": null,
     "status": "sent",
     "followedUp1": false,
-    "followedUp2": false
+    "followedUp2": false,
+    "followedUp": true,
+    "followUpDate": "2026-12-16T15:03:00.155Z"
   },
   {
     "type": "new",
@@ -21072,7 +21076,9 @@
     "replyDate": null,
     "status": "sent",
     "followedUp1": false,
-    "followedUp2": false
+    "followedUp2": false,
+    "followedUp": true,
+    "followUpDate": "2026-12-16T15:04:19.456Z"
   },
   {
     "type": "new",
@@ -21097,7 +21103,9 @@
     "replyDate": null,
     "status": "sent",
     "followedUp1": false,
-    "followedUp2": false
+    "followedUp2": false,
+    "followedUp": true,
+    "followUpDate": "2026-12-16T15:05:42.024Z"
   },
   {
     "type": "new",
@@ -21123,5 +21131,85 @@
     "status": "sent",
     "followedUp1": false,
     "followedUp2": false
+  },
+  {
+    "type": "followup1",
+    "campaign": 2,
+    "name": "Bartels Construction",
+    "contactName": "Kent",
+    "title": "Owner",
+    "contactRank": "senior",
+    "email": "kent@bartelsconstruction.net",
+    "linkedin": "http://www.linkedin.com/in/kent-bartels-55286925",
+    "industry": "construction companies",
+    "city": "",
+    "subject": "Re: Following up — Aeroview Drone Technologies",
+    "body": "Howdy Bartels Construction,\n\nJust wanted to follow up on my previous email about Aeroview Drone Technologies.",
+    "date": "2026-12-16",
+    "time": "2026-12-16T15:01:12.926Z",
+    "replied": false,
+    "replyText": null,
+    "replyDate": null,
+    "status": "sent"
+  },
+  {
+    "type": "followup1",
+    "campaign": 2,
+    "name": "TiCon Texas Construction Services",
+    "contactName": "Marty",
+    "title": "Construction Manager",
+    "contactRank": "mid",
+    "email": "mhensley@ticontexas.com",
+    "linkedin": "http://www.linkedin.com/in/marty-hensley-1485252b3",
+    "industry": "construction companies",
+    "city": "",
+    "subject": "Re: Following up — Aeroview Drone Technologies",
+    "body": "Howdy TiCon Texas Construction Services,\n\nJust wanted to follow up on my previous email about Aeroview Drone Technologies.",
+    "date": "2026-12-16",
+    "time": "2026-12-16T15:03:00.155Z",
+    "replied": false,
+    "replyText": null,
+    "replyDate": null,
+    "status": "sent"
+  },
+  {
+    "type": "followup1",
+    "campaign": 2,
+    "name": "Hargrove Roofing & Construction",
+    "contactName": "Craig",
+    "title": "Owner",
+    "contactRank": "senior",
+    "email": "craig@hargroveroofing.com",
+    "linkedin": "http://www.linkedin.com/in/craig-little-a741ba78",
+    "industry": "construction companies",
+    "city": "",
+    "subject": "Re: Following up — Aeroview Drone Technologies",
+    "body": "Howdy Hargrove Roofing & Construction,\n\nJust wanted to follow up on my previous email about Aeroview Drone Technologies.",
+    "date": "2026-12-16",
+    "time": "2026-12-16T15:04:19.456Z",
+    "replied": false,
+    "replyText": null,
+    "replyDate": null,
+    "status": "sent"
+  },
+  {
+    "type": "followup1",
+    "campaign": 2,
+    "name": "StoneManor Homes",
+    "contactName": "Nick",
+    "title": "Construction Manager",
+    "contactRank": "mid",
+    "email": "nlabarbera@stonemanorhomes.com",
+    "linkedin": "http://www.linkedin.com/in/nick-labarbera-1a01b3a3",
+    "industry": "construction companies",
+    "city": "",
+    "subject": "Re: Following up — Aeroview Drone Technologies",
+    "body": "Howdy StoneManor Homes,\n\nJust wanted to follow up on my previous email about Aeroview Drone Technologies.",
+    "date": "2026-12-16",
+    "time": "2026-12-16T15:05:42.024Z",
+    "replied": false,
+    "replyText": null,
+    "replyDate": null,
+    "status": "sent"
   }
 ]
