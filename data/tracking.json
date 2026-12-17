@@ -21130,7 +21130,9 @@
     "replyDate": null,
     "status": "sent",
     "followedUp1": false,
-    "followedUp2": false
+    "followedUp2": false,
+    "followedUp": true,
+    "followUpDate": "2026-12-17T15:03:21.095Z"
   },
   {
     "type": "followup1",
@@ -21207,6 +21209,26 @@
     "body": "Howdy StoneManor Homes,\n\nJust wanted to follow up on my previous email about Aeroview Drone Technologies.",
     "date": "2026-12-16",
     "time": "2026-12-16T15:05:42.024Z",
+    "replied": false,
+    "replyText": null,
+    "replyDate": null,
+    "status": "sent"
+  },
+  {
+    "type": "followup1",
+    "campaign": 2,
+    "name": "Ashton Woods Homes",
+    "contactName": "Jason",
+    "title": "Vice President of Construction",
+    "contactRank": "senior",
+    "email": "jason.edwards@starlighthomes.com",
+    "linkedin": "http://www.linkedin.com/in/jason-edwards-06b64512a",
+    "industry": "construction companies",
+    "city": "",
+    "subject": "Re: Following up — Aeroview Drone Technologies",
+    "body": "Howdy Ashton Woods Homes,\n\nJust wanted to follow up on my previous email about Aeroview Drone Technologies.",
+    "date": "2026-12-17",
+    "time": "2026-12-17T15:03:21.095Z",
     "replied": false,
     "replyText": null,
     "replyDate": null,
